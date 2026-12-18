@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UTF-8">
+        <title>Operador Ternário</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 40px;
+            }
+
+            button {
+                padding: 8px 16px;
+                margin-right: 8px;
+                cursor: pointer;
+            }
+
+            #resultado {
+                font-weight: bold;
+                margin-top: 20px;
+                color: #333;
+            }
+        </style>
+    </head>
+    <body>
+        <h2>Queres um café?</h2>
+
+        <!-- Botões de Sim e Não na página -->
+        <button onclick="responder(true)">Sim</button>
+        <button onclick="responder(false)">Não</button>
+
+        <!-- Espaço onde a resposta vai aparecer -->
+        <p id="resultado"></p>
+
+        <script>
+            function responder(querCafe) {
+                // Operador Ternário: (condição) ? "se sim" : "se não"
+                let mensagem = querCafe
+                    ? "Aqui tens o teu café!"
+                    : "Tudo bem, fica para a próxima.";
+
+                // Escreve a resposta diretamente na página
+                document.getElementById("resultado").innerText = mensagem;
+            }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UTF-8">
+        <title>Estrutura Switch</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 40px;
+            }
+        </style>
+    </head>
+    <body>
+        <h2>Exemplo de Switch</h2>
+        <p>Atualiza a página para testar novamente.</p>
+
+        <script>
+            // Pede um número ao utilizador e guarda-o como texto
+            let dia = prompt("Escreve um número entre 1 e 3");
+
+            // Verifica qual o valor guardado na variável "dia"
+            switch (dia) {
+                case "1":
+                    alert("Segunda");
+                    break; // Para a execução para não ler os casos seguintes
+                case "2":
+                    alert("Terça");
+                    break;
+                case "3":
+                    alert("Quarta");
+                    break;
+                // Executa se o valor não corresponder a nenhuma das opções acima
+                default:
+                    alert("Número inválido!");
+            }
+        </script>
+    </body>
+</html>
